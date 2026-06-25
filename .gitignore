@@ -1,0 +1,8 @@
+wenet/
+wenet-model/
+smart-turn/.venv/
+smart-turn/__pycache__/
+smart-turn/silero_vad.onnx
+__pycache__/
+*.pyc
+nohup.out
